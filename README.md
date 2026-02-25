@@ -1,0 +1,1 @@
+# eslint_husky_sentry_gyak
